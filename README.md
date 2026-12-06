@@ -114,3 +114,24 @@ All models are independently trained and created by **SeaVow**.
 
 ### 3. Amarinna 风格 LoRA (`Anima2B` 对比)
 <img src="https://github.com/user-attachments/assets/1309bc07-44d2-4fc4-ba20-af72aa93d6b5" width="880"/>
+---
+
+## ⬇️ 模型下载与解压说明 / Download & Extraction / ダウンロードと解凍案内
+
+👉 **[点击前往 Releases 页面下载模型权重 / Download Models (GitHub Releases) / モデルのダウンロードはこちら](https://github.com/SeaVow/Hanser-and-Style-Lora/releases/tag/V1.0.0)**  
+🔑 **[点击前往毛怪俱乐部获取解压密码 / Get Password on Maoguai Club / 解凍パスワードの取得（毛怪クラブ）](https://2550505.com)**
+
+### 🇨🇳 文件与压缩包说明
+* **`Amarinna.Lora.All.zip`**：打包收录了 `Amarinna_SeaVowAmina_v1.safetensors` 与 `Amarinna_SeaVowIllustrious_v1.safetensors` 两款风格模型（**无解压密码**）。
+* **`Hanser.OC_SeaVow_V1.zip`**：内含 Hanser 人物 LoRA 模型。为防止滥用，本压缩包设有解压密码，密码已在 **[毛怪俱乐部](https://2550505.com)** 本人发布的帖子中公布。
+* **`SeaVow.Lora.All.zip`**：合集包，完整收录了上述全部 3 款 LoRA 模型。因包含人物模型，同样设有解压密码，密码与 `Hanser.OC_SeaVow_V1.zip` 相同。
+
+### 🇺🇸 Files & Archive Guide
+* **`Amarinna.Lora.All.zip`**: Contains both style LoRAs (`Amarinna_SeaVowAmina_v1.safetensors` and `Amarinna_SeaVowIllustrious_v1.safetensors`). **No password required.**
+* **`Hanser.OC_SeaVow_V1.zip`**: Contains the Hanser character LoRA. To prevent misuse, this archive is password-protected; the password is provided in my post on **[Maoguai Club](https://2550505.com)**.
+* **`SeaVow.Lora.All.zip`**: Complete bundle containing all 3 LoRA models listed above. As it includes the character LoRA, it also requires the exact same extraction password as `Hanser.OC_SeaVow_V1.zip`.
+
+### 🇯🇵 ファイルおよび圧縮パッケージのご案内
+* **`Amarinna.Lora.All.zip`**：スタイルLoRA 2種（`Amarinna_SeaVowAmina_v1.safetensors` および `Amarinna_SeaVowIllustrious_v1.safetensors`）をまとめたアーカイブです（**パスワード不要**）。
+* **`Hanser.OC_SeaVow_V1.zip`**：HanserのキャラクターLoRAが含まれています。悪用防止のため解凍パスワードを設定しております。パスワードは **[毛怪クラブ（Maoguai Club）](https://2550505.com)** の私の投稿に記載しております。
+* **`SeaVow.Lora.All.zip`**：上記3種類のLoRAすべてを収録したオールインワン版です。キャラクターLoRAが含まれるため、こちらも `Hanser.OC_SeaVow_V1.zip` と同じ解凍パスワードが必要となります。
