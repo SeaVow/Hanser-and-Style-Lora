@@ -89,3 +89,16 @@ All models are independently trained and created by **SeaVow**.
 * **中文**：
   * **训练初衷**：目前开源社区中基于 IllustriousXL 架构的 Hanser 2D 二次元风格人物模型极为稀缺（现有模型多基于 3D MMD 素材训练，二次元动漫还原度有限）。本模型基于 **WAI-IllustriousXL-v17** 训练（该底模目前在 Civitai 已下架，但本权重通用于标准 IllustriousXL 系列底模），旨在填补高质量 2D 动漫风格模型的空白。
   * **生成特性与提示词建
+---
+
+## 🖼️ 效果展示 / Showcase / サンプル画像
+
+| Hanser 人物 LoRA (样图 1) | Hanser 人物 LoRA (样图 2) |
+| :---: | :---: |
+| <img src="这里替换为第1张图的完整链接" width="430"/> | <img src="这里替换为第4张图的完整链接" width="430"/> |
+| *测试协作者生成样图 1* | *测试协作者生成样图 2* |
+
+| Amarinna 风格 LoRA (样图 1) | Amarinna 风格 LoRA (样图 2) |
+| :---: | :---: |
+| <img src="这里替换为第2张图的完整链接" width="430"/> | <img src="这里替换为第3张图的完整链接" width="430"/> |
+| *风格展示样图 1* | *风格展示样图 2* |
