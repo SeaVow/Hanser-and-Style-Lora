@@ -93,12 +93,15 @@ All models are independently trained and created by **SeaVow**.
 
 ## 🖼️ 效果展示 / Showcase / サンプル画像
 
-| Hanser 人物 LoRA (样图 1) | Hanser 人物 LoRA (样图 2) |
+### 1. Hanser 人物 LoRA (`Hanser OC_SeaVow_V1`)
+
+| 样图 1 / Sample 1 | 样图 2 / Sample 2 |
 | :---: | :---: |
-| <img src="这里替换为第1张图的完整链接" width="430"/> | <img src="这里替换为第4张图的完整链接" width="430"/> |
+| <img src="https://github.com/user-attachments/assets/aa862b15-ba8d-4fc8-af52-494b58a515b7" width="430"/> | <img src="https://github.com" width="430"/> |
 | *测试协作者生成样图 1* | *测试协作者生成样图 2* |
 
-| Amarinna 风格 LoRA (样图 1) | Amarinna 风格 LoRA (样图 2) |
-| :---: | :---: |
-| <img src="这里替换为第2张图的完整链接" width="430"/> | <img src="这里替换为第3张图的完整链接" width="430"/> |
-| *风格展示样图 1* | *风格展示样图 2* |
+### 2. Amarinna 风格 LoRA (`WAI-IllustriousXL` 对比)
+<img src="https://github.com" width="880"/>
+
+### 3. Amarinna 风格 LoRA (`Anima2B` 对比)
+<img src="https://github.com/user-attachments/assets/1309bc07-44d2-4fc4-ba20-af72aa93d6b5" width="880"/>
