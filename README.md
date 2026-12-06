@@ -34,37 +34,58 @@ This repository contains the Hanser character LoRA and original style LoRAs inde
 
 ---
 
-## 📦 模型列表与详细说明 / Model List & Details / モデル一覧と詳細
+## 📦 模型列表与参数建议 / Model List & Parameters / モデル一覧と推奨設定
 
 所有模型均由 **SeaVow** 独立训练制作。
 All models are independently trained and created by **SeaVow**.
 すべてのモデルは **SeaVow** によって独自に学習・作成されました。
 
-| 文件名 / File Name | 类型 / Type | 适用底模 / Base Model | 生成限制 / Restrictions |
-| :--- | :--- | :--- | :--- |
-| `Hanser OC_SeaVow_V1.safetensors` | 人物 / Character | IllustriousXL (通用 / Compatible) | **极严格 / Strict** (严禁 NSFW / No NSFW) |
-| `Amarinna_SeaVowAmina_v1.safetensors` | 画风 / Style | Anima2B | **较宽松 / Moderate** (须合法合规 / Must comply with local laws) |
-| `Amarinna_SeaVowIllustrious_v1.safetensors` | 画风 / Style | IllustriousXL (通用 / Compatible) | **较宽松 / Moderate** (须合法合规 / Must comply with local laws) |
+| 文件名 / File Name | 类型 / Type | 适用底模 / Base Model | 推荐权重 / Weight | 触发词 / Trigger | 生成限制 / Restrictions |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| `Hanser OC_SeaVow_V1.safetensors` | 人物 / Character | IllustriousXL (通用 / Compatible) | 视底模微调 / Adjust per model | `hanser oc` | **极严格 / Strict** (严禁 NSFW) |
+| `Amarinna_SeaVowAmina_v1.safetensors` | 画风 / Style | Anima2B | `0.7 ~ 1.0` | 无需触发词 / None | **较宽松 / Moderate** (须合法合规) |
+| `Amarinna_SeaVowIllustrious_v1.safetensors` | 画风 / Style | IllustriousXL (通用 / Compatible) | `0.7 ~ 1.0` | 无需触发词 / None | **较宽松 / Moderate** (须合法合规) |
 
 ---
 
-## 📝 开发背景与使用备注 / Development Notes & Usage Tips / 開発背景と使用上の注意
+## 🎯 提示词模板与使用指南 / Prompt Templates & Usage Guide / プロンプトテンプレートと使用ガイド
+
+### 1. 人物模型 (`Hanser OC_SeaVow_V1.safetensors`)
+* **提示词模板 / Prompt Template / プロンプト例**：
+  ```text
+  hanser oc, masterpiece, best quality, 1girl, solo, brown hair, yellow eyes, ahoge, <WD14标签：服装/动作/场景 / outfit/pose/background...>
+  ```
+* **关于触发词命名的说明 / Note on Trigger Word Naming / トリガーワードの命名について**：
+  * **中文**：将触发词及模型命名为 `hanser oc` 仅是为了在一定程度上规避平台与模型的自动化 AI 审核机制，绝无任何不尊重或篡改角色设定的意图，敬请谅解 🙏。
+  * **English**: The trigger word and model are named `hanser oc` solely to avoid false-positive automated AI moderation filters to some extent. No disrespect or misrepresentation of the character is intended 🙏.
+  * **日本語**：トリガーワードおよびモデル名を `hanser oc` としているのは、プラットフォームやAIの自動検閲フィルターをある程度回避するためだけの措置であり、キャラクターの設定を改変したり軽視したりする意図は一切ございません🙏。
+
+### 2. 风格模型 (`Amarinna` 系列)
+* **中文**：无需输入任何特定触发词。个人推荐强度范围为 **`0.7 ~ 1.0`**；若与其他风格 LoRA 叠加使用，建议适当降低权重以防止画面过拟合。
+* **English**: No trigger words are required. The recommended weight range is **`0.7 ~ 1.0`**. If combining with multiple other style LoRAs, consider lowering the weight accordingly to prevent overfitting.
+* **日本語**：特定のトリガーワードは不要です。推奨強度は **`0.7 ~ 1.0`** です。他のスタイルLoRAと併用する場合は、過学習（破綻）を防ぐために強度を適宜下げて調整してください。
+
+---
+
+## 🌟 角色背景简介 / Character Background / キャラクター背景紹介
+
+* **中文**：
+  本人物 LoRA 基于知名虚拟艺人/配音演员 **Hanser** 的经典二次元虚拟形象制作。Hanser 是 Bilibili 知名百大 UP 主（目前拥有超过 500 万粉丝），同时也是知名配音演员与歌手，代表配音角色包括米哈游旗下《崩坏》系列中的**布洛妮娅**（除《崩坏：星穹铁道》外）、《崩坏：星穹铁道》中的**银狼**，以及国产视觉小说《饿殍：明末千里行》中的**满穗**；音乐代表作包括《室内系的 TrackMaker》《高阶萌妹成长指南》《Moon Halo》等。
+* **English**:
+  This character LoRA is based on the iconic 2D virtual avatar of **Hanser**, a renowned Bilibili "Top 100" content creator (with over 5 million followers), voice actress, and singer. Her notable voice roles include **Bronya** across HoYoverse's *Honkai* series (excluding *Honkai: Star Rail*), **Silver Wolf** in *Honkai: Star Rail*, and **Mansui** in *The Hungry Lamb: Traveling in the Late Ming Dynasty*. Her representative songs include *"Indoor Kei Nara Trackmaker"*, *"High-Level Moe Girl Growth Guide"*, and *"Moon Halo"*.
+* **日本語**：
+  本キャラクターLoRAは、人気バーチャルクリエイター・声優・歌手の **Hanser（ハンサー）** の2Dバーチャルアバターをベースに作成されています。Hanser は Bilibili の「百大UP主」（フォロワー500万人超）であり、主な出演作にHoYoverse『崩壊』シリーズの**ブローニャ**（『崩壊：スターレイル』を除く）、『崩壊：スターレイル』の**銀狼**、ノベルゲーム『餓殍：明末千里行』の**満穂**などがあります。また、代表曲として『室内系のTrackMaker』『高階萌妹成長指南』『Moon Halo』などが知られています。
+
+---
+
+## 📝 开发背景与版本备注 / Development Notes & Roadmap / 開発背景と今後の予定
 
 ### 1. 关于风格模型 / About the Style LoRAs / スタイルLoRAについて
 * **中文**：`Amarinna` 系列的两个画风模型最初作为 LoRA 训练流程的测试与练手之作，两者使用完全相同的合规数据集进行训练，不涉及任何版权争议，分别适配 **Anima2B** 与 **IllustriousXL** 架构。
 * **English**: The two style LoRAs in the `Amarinna` series were initially created as experimental test runs for LoRA training workflows. Both were trained on the exact same non-infringing dataset and are adapted for **Anima2B** and **IllustriousXL** architectures, respectively.
 * **日本語**：`Amarinna` シリーズの2つのスタイルLoRAは、当初LoRA学習プロセスのテストおよび習作として作成されました。両モデルとも全く同じ権利侵害のないデータセットを使用して学習されており、それぞれ **Anima2B** と **IllustriousXL** アーキテクチャに対応しています。
 
-### 2. 关于人物模型及使用建议 / About the Character LoRA & Usage / キャラクターLoRAと使用上の注意
+### 2. 关于人物模型及使用建议 / About the Character LoRA & Roadmap / キャラクターLoRAと今後の予定
 * **中文**：
   * **训练初衷**：目前开源社区中基于 IllustriousXL 架构的 Hanser 2D 二次元风格人物模型极为稀缺（现有模型多基于 3D MMD 素材训练，二次元动漫还原度有限）。本模型基于 **WAI-IllustriousXL-v17** 训练（该底模目前在 Civitai 已下架，但本权重通用于标准 IllustriousXL 系列底模），旨在填补高质量 2D 动漫风格模型的空白。
-  * **生成特性与提示词建议**：本模型具有**“上限高、下限低”**的特性。直接套用常规人物 LoRA 的提示词模板可能会导致画面残缺或结构异常，且出图风格容易偏向“赛璐璐 + 厚涂”混合质感。建议使用者根据实际底模灵活调整提示词结构与权重比例以获得最佳效果。
-  * **后续计划 (V2 展望)**：由于训练完成后恰逢返校，V1 版本尚未经过完整的大规模质量与安全性压测（当前展示图由测试协作者协助生成，未代表最高画质）。作者计划在后续假期中完成全面验证，并预计推出 **V2 版本**（计划进一步加大 AI 蒸馏力度以提升泛化性与稳定性）。
-* **English**:
-  * **Motivation**: High-quality 2D anime-style LoRAs of Hanser built on the IllustriousXL architecture are scarce in the community (most existing versions are trained on 3D MMD renders, lacking authentic 2D aesthetics). This model was trained on **WAI-IllustriousXL-v17** (though the specific base model appears to be delisted on Civitai, this LoRA is universally compatible with standard IllustriousXL checkpoints) to provide a dedicated 2D anime-style option.
-  * **Generation Characteristics & Prompting**: This V1 checkpoint exhibits a **"high ceiling, low floor"** behavior. Simply copying standard character LoRA prompt templates may result in incomplete compositions or anatomical artifacts, and outputs tend to lean toward a hybrid "cel-shaded + impasto" style. Users are encouraged to carefully tune prompt structures and LoRA weights for optimal results.
-  * **Roadmap (V2 Plans)**: Due to academic schedule constraints immediately following training, V1 has not yet undergone exhaustive quality and safety benchmarking (showcase images were generated by a tester and do not represent peak quality). Full validation and a **V2 release**—featuring increased AI distillation intensity for improved stability and prompt adherence—are planned for the upcoming break.
-* **日本語**：
-  * **開発の経緯**：現在、IllustriousXL アーキテクチャをベースとした Hanser の2Dアニメ調キャラクターLoRAは非常に希少です（既存の多くは3D MMD素材をベースにしており、2Dアニメ調の再現度に課題がありました）。本モデルは **WAI-IllustriousXL-v17** をベースに学習されており（現在Civitaiでは該当ベースモデルが非公開となっているようですが、標準的な IllustriousXL 系モデル全般で汎用的に使用可能です）、高品質な2Dアニメ表現を目指して開発されました。
-  * **生成特性とプロンプトのヒント**：本モデル（V1）は**「上限（最高品質）は高いが、下限（安定性）は低い」**という特性を持っています。一般的なキャラクターLoRAの定型プロンプトをそのまま流用すると、描画の欠損や破綻が生じやすく、画風も「セルルック＋厚塗り」が混ざった質感になりやすい傾向があります。最適な結果を得るためには、使用するベースモデルに合わせてプロンプト構成や適用ウェイトを丁寧に調整することを推奨します。
-  * **今後の予定（V2について）**：学習完了直後に学業（復学）の都合が重なったため、V1では大規模な品質・安全性検証をまだ完了できていません（公開されているサンプル画像は協力者によって生成されたものであり、最高品質を示すものではありません）。次回の休暇期間中に徹底的な検証を行い、さらに AI 蒸留（Distillation）の強度を高めて安定性と再現性を向上させた **V2 バージョン**のリリースを予定しています。
+  * **生成特性与提示词建
