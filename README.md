@@ -106,11 +106,11 @@ All models are independently trained and created by **SeaVow**.
 
 | 样图 1 / Sample 1 | 样图 2 / Sample 2 |
 | :---: | :---: |
-| <img src="https://github.com" width="430"/> | <img src="https://github.com" width="430"/> |
+| <img src="https://github.com/user-attachments/assets/aa862b15-ba8d-4fc8-af52-494b58a515b7" width="430"/> | <img src="https://github.com/user-attachments/assets/aff7266c-0ccb-4e19-9940-0391b5ed2963" width="430"/> |
 | *测试协作者生成样图 1* | *测试协作者生成样图 2* |
 
 ### 2. Amarinna 风格 LoRA (`WAI-IllustriousXL` 对比)
-<img src="https://github.com" width="880"/>
+<img src="https://github.com/user-attachments/assets/556126f9-ba53-4c46-9ed7-1555712e3ca9" width="880"/>
 
 ### 3. Amarinna 风格 LoRA (`Anima2B` 对比)
-<img src="https://github.com" width="880"/>
+<img src="https://github.com/user-attachments/assets/1309bc07-44d2-4fc4-ba20-af72aa93d6b5" width="880"/>
