@@ -135,3 +135,26 @@ All models are independently trained and created by **SeaVow**.
 * **`Amarinna.Lora.All.zip`**：スタイルLoRA 2種（`Amarinna_SeaVowAmina_v1.safetensors` および `Amarinna_SeaVowIllustrious_v1.safetensors`）をまとめたアーカイブです（**パスワード不要**）。
 * **`Hanser.OC_SeaVow_V1.zip`**：HanserのキャラクターLoRAが含まれています。悪用防止のため解凍パスワードを設定しております。パスワードは **[毛怪クラブ（Maoguai Club）](https://2550505.com)** の私の投稿に記載しております。
 * **`SeaVow.Lora.All.zip`**：上記3種類のLoRAすべてを収録したオールインワン版です。キャラクターLoRAが含まれるため、こちらも `Hanser.OC_SeaVow_V1.zip` と同じ解凍パスワードが必要となります。
+---
+
+## ☕ 支持作者 / Support the Author / 作者を支援する
+
+* **中文**：
+  * 所有模型均免费开源分享。如果您喜欢我制作的 **`Amarinna` 原创风格模型**，欢迎通过爱发电自愿请我喝杯咖啡，用于补贴训练显卡算力成本。
+  * ⚠️ **重要声明**：**本赞助通道严格不支持、不接受任何因 `Hanser` 人物 LoRA 而进行的捐赠**（该人物模型纯属免费同人技术交流，与任何商业或打赏行为完全无关，且本赞助不设任何付费解锁内容）。
+  * 🔞 **理性消费与未成年人保护**：**未成年人请勿进行任何形式的捐赠或打赏**；成年用户也请结合自身经济状况**量力而行，切勿盲目或沉迷消费**。
+  * 💖 **感谢支持**：**您的点赞（Star）、使用反馈与精神支持，同样是我持续更新与研究的巨大动力！**
+
+* **English**:
+  * All models are shared completely free of charge. If you enjoy my original **`Amarinna` style LoRAs**, feel free to support me on Afdian to help cover GPU training costs.
+  * ⚠️ **Important Notice**: **Donations made on account of the `Hanser` character LoRA are strictly NOT supported or accepted** (the character model is shared purely for non-commercial fan research, is completely unrelated to any donations, and no paywalled content exists).
+  * 🔞 **Responsible Spending & Minors Notice**: **Minors (under 18) are strictly prohibited from donating.** Adults should also **spend responsibly within their means and avoid excessive or impulsive spending**.
+  * 💖 **Thank You**: **Your Stars, feedback, and moral support are equally a huge motivation for my continued research and updates!**
+
+* **日本語**：
+  * すべてのモデルは完全無料で公開しています。オリジナルスタイルLoRA **`Amarinna`** を気に入っていただけましたら、学習用GPUコストの支援としてAfdianにてご支援いただけると嬉しいです。
+  * ⚠️ **重要なお知らせ**：**`Hanser` キャラクターLoRAを目的とした寄付・支援は一切受け付けておりません**（キャラクターモデルは純粋な非商用・技術交流目的であり、金銭的支援とは一切無関係です。また、有料限定コンテンツ等もございません）。
+  * 🔞 **節度ある利用と未成年者への注意**：**未成年の方の寄付・支援は固くお断りいたします。** 成人の方もご自身の経済状況に合わせ、**無理のない範囲で節度を持ってご支援ください（過度な課金・浪費はお控えください）**。
+  * 💖 **感謝の言葉**：**皆様からのスター（Star）や感想、温かい精神的な応援も、今後の開発・研究を続ける大きな原動力です！**
+
+👉 **[前往爱发电支持作者 / Support via Afdian / Afdianで支援する](https://afdian.com/a/SeaVow)**
