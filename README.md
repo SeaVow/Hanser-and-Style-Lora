@@ -2,11 +2,7 @@
   <img src="https://github.com/user-attachments/assets/63eeb8c1-2f07-412d-85ff-54f478119ef4" width="600" alt="Amarinna Lora - SeaVow" />
   <h1>Hanser-and-Style-Lora</h1>
   <p>
-    本仓库收录了由 <b>SeaVow</b> 独立制作的 Hanser 人物 LoRA 以及原创画风 LoRA。<br>
-    This repository contains the Hanser character LoRA and original style LoRAs independently trained by <b>SeaVow</b>.<br>
-    本リポジトリには、<b>SeaVow</b> が独自に作成した Hanser のキャラクターLoRA およびオリジナルスタイルLoRA が収録されています。
-  </p>
-</div>
+    
 # Hanser-and-Style-Lora
 
 本仓库收录了由 **SeaVow** 独立制作的 Hanser 人物 LoRA 以及原创画风 LoRA。
